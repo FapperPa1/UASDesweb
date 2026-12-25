@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PTM - My Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <h1 class="logo">PTM</h1>
+        <nav class="nav-menu" aria-label="Navigasi Utama">
+            <a href="index.html">Dashboard</a>
+            <a href="tasks.html">My Tasks</a>
+            <a href="calendar.html">Calendar</a>
+        </nav>
+        <a href="#modal-add-task" class="add-task-btn">Add New Task</a>
+    </aside>
+
+    <main class="main-wrapper">
+        <header class="topbar">
+            <form class="search-box" role="search">
+                <input type="text" placeholder="Search" aria-label="Search">
+                <span>🔍</span>
+            </form>
+            <section class="user-actions" aria-label="Profil Pengguna">
+                <span class="bell-icon">🔔</span>
+                <figure class="profile">
+                    <span class="avatar">👨🏽</span>
+                    <figcaption>Rusdi Ironi</figcaption>
+                </figure>
+            </section>
+        </header>
+
+        <section class="content-area">
+            <h2 class="section-title">My task</h2>
+            <table class="mytask-table">
+                <thead>
+                    <tr>
+                        <th>Task Name :</th>
+                        <th>Due Date :</th>
+                        <th>Priority :</th>
+                        <th>Progress :</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bahasa Indonesia Essay</td>
+                        <td><time>📅 Due 19/7</time></td>
+                        <td><span class="badge prio-low">Low</span></td>
+                        <td><span class="badge prog-done">Done</span></td>
+                    </tr>
+                    <tr>
+                        <td>PKN</td>
+                        <td><time>📅 Due 1/8</time></td>
+                        <td><span class="badge prio-med">Medium</span></td>
+                        <td><span class="badge prog-undone">Undone</span></td>
+                    </tr>
+                    <tr>
+                        <td>Wawasan Pendidik</td>
+                        <td><time>📅 Due 15/7</time></td>
+                        <td><span class="badge prio-high">High</span></td>
+                        <td><span class="badge prog-undone">Undone</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <dialog class="modal-overlay" id="modal-add-task">
+        <a href="#" class="modal-backdrop-close" aria-label="Tutup"></a>
+        <article class="modal-box">
+            <header class="modal-header">
+                <h2>Add New Task</h2>
+                <a href="#" class="close-btn" aria-label="Tutup">✕</a>
+            </header>
+            <form action="#">
+                <fieldset class="form-group">
+                    <label for="task-title">Task Title</label>
+                    <input type="text" id="task-title" placeholder="Enter Task Title" required>
+                </fieldset>
+                <fieldset class="form-group">
+                    <label for="due-date">Due Date</label>
+                    <input type="date" id="due-date" required>
+                </fieldset>
+                <fieldset class="form-group">
+                    <label for="task-desc">Task Description</label>
+                    <textarea id="task-desc" placeholder="Description"></textarea>
+                </fieldset>
+                <fieldset class="form-group">
+                    <label>Attachment</label>
+                    <label class="file-upload-box">
+                        <span>📤</span>
+                        <span>Drag & Drop Files</span>
+                        <input type="file" style="display: none;">
+                    </label>
+                </fieldset>
+                <footer class="modal-footer">
+                    <a href="#" class="btn-submit">Add Task</a>
+                    <a href="#" class="btn-cancel">Cancel</a>
+                </footer>
+            </form>
+        </article>
+    </dialog>
+</body>
+</html>

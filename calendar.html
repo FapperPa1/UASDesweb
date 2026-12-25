@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PTM - Calender</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <h1 class="logo">PTM</h1>
+        <nav class="nav-menu" aria-label="Navigasi Utama">
+            <a href="index.html">Dashboard</a>
+            <a href="tasks.html">My Tasks</a>
+            <a href="calendar.html">Calendar</a>
+        </nav>
+        <a href="#modal-add-task" class="add-task-btn">Add New Task</a>
+    </aside>
+
+    <main class="main-wrapper">
+        <header class="topbar">
+            <form class="search-box" role="search">
+                <input type="text" placeholder="Search" aria-label="Search">
+                <span>🔍</span>
+            </form>
+            <section class="user-actions" aria-label="Profil Pengguna">
+                <span class="bell-icon">🔔</span>
+                <figure class="profile">
+                    <span class="avatar">👨🏽</span>
+                    <figcaption>Rusdi Ironi</figcaption>
+                </figure>
+            </section>
+        </header>
+
+        <section class="content-area">
+            <header class="cal-top-controls">
+                <h2 class="cal-month-title">JULY 2022</h2>
+                <p class="cal-month-title" style="font-size: 15px;">« JULY/AUG »</p>
+                <nav class="cal-nav-group" aria-label="Tampilan Kalender">
+                    <span>DAY</span>
+                    <span>WEEK</span>
+                    <span style="background: #e5e7eb;">MONTH</span>
+                </nav>
+            </header>
+
+            <table class="full-calendar">
+                <thead>
+                    <tr>
+                        <th>SUNDAY</th><th>MONDAY</th><th>TUESDAY</th><th>WEDNESDAY</th><th>THURSDAY</th><th>FRIDAY</th><th>SATURDAY</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td>
+                    </tr>
+                    <tr>
+                        <td>8</td><td>9</td><td>10</td>
+                        <td>11<mark class="cal-event ev-pink">Hangout with friends</mark></td>
+                        <td>12</td><td>13</td><td>14</td>
+                    </tr>
+                    <tr>
+                        <td>15<mark class="cal-event ev-orange">Due Task</mark></td>
+                        <td>16</td>
+                        <td>17<mark class="cal-event ev-green">Interview with supervisor</mark></td>
+                        <td>18</td><td>19</td><td>20</td><td>21</td>
+                    </tr>
+                    <tr>
+                        <td>22</td>
+                        <td>23<mark class="cal-event ev-green">zoom meeting</mark></td>
+                        <td>24</td><td>25</td><td>26</td><td>27</td><td>28</td>
+                    </tr>
+                    <tr>
+                        <td>29<mark class="cal-event ev-pink">Hari ulang tahun</mark></td>
+                        <td>30</td><td>31</td>
+                        <td style="color:#999;">1<mark class="cal-event ev-orange">Due Task</mark></td>
+                        <td style="color:#999;">2</td><td style="color:#999;">3</td><td style="color:#999;">4</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <dialog class="modal-overlay" id="modal-add-task">
+        <a href="#" class="modal-backdrop-close" aria-label="Tutup"></a>
+        <article class="modal-box">
+            <header class="modal-header">
+                <h2>Add New Task</h2>
+                <a href="#" class="close-btn" aria-label="Tutup">✕</a>
+            </header>
+            <form action="#">
+                <fieldset class="form-group">
+                    <label for="task-title">Task Title</label>
+                    <input type="text" id="task-title" placeholder="Enter Task Title" required>
+                </fieldset>
+                <fieldset class="form-group">
+                    <label for="due-date">Due Date</label>
+                    <input type="date" id="due-date" required>
+                </fieldset>
+                <fieldset class="form-group">
+                    <label for="task-desc">Task Description</label>
+                    <textarea id="task-desc" placeholder="Description"></textarea>
+                </fieldset>
+                <fieldset class="form-group">
+                    <label>Attachment</label>
+                    <label class="file-upload-box">
+                        <span>📤</span>
+                        <span>Drag & Drop Files</span>
+                        <input type="file" style="display: none;">
+                    </label>
+                </fieldset>
+                <footer class="modal-footer">
+                    <a href="#" class="btn-submit">Add Task</a>
+                    <a href="#" class="btn-cancel">Cancel</a>
+                </footer>
+            </form>
+        </article>
+    </dialog>
+</body>
+</html>

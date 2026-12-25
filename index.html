@@ -1,44 +1,113 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Beranda - Website Top-up</title>
+    <title>PTM - Dashboard</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
-        <img src="logo.png" alt="logo" width="100" height="100">
-        <nav>
-            <a href="index.html">Beranda</a>
-            <a href="kontak.html">Kontak</a>
-            <a href="#keunggulan">Keunggulan</a>
-            <a href="#tentang-kami">Tentang Kami</a>
-            <a href="produk.html">Produk</a>
+    <aside class="sidebar">
+        <h1 class="logo">PTM</h1>
+        <nav class="nav-menu" aria-label="Navigasi Utama">
+            <a href="index.html">Dashboard</a>
+            <a href="tasks.html">My Tasks</a>
+            <a href="calendar.html">Calendar</a>
         </nav>
-    </header>
-    <main>
-        <h1>Selamat Datang di Website Top-up</h1>
-        <p>Website ini menyediakan berbagai informasi dan diskusi seputar top-up game dan layanan digital lainnya.</p>
-        <p><a href="produk.html">Lihat Produk</a></p>
+        <a href="#modal-add-task" class="add-task-btn">Add New Task</a>
+    </aside>
 
-        <section id="keunggulan">
-            <h2>Keunggulan Kami</h2>
-            <ol type="I">
-                <li>Harga Terjangkau: Kami menawarkan harga yang kompetitif untuk berbagai layanan top-up.</li>
-                <li>Proses Cepat: Transaksi top-up dilakukan dengan cepat dan efisien.</li>
-                <li>Layanan Pelanggan: Tim kami siap membantu Anda dengan pertanyaan dan masalah yang mungkin Anda hadapi.</li>
-            </ol>
-        </section>
+    <main class="main-wrapper">
+        <header class="topbar">
+            <form class="search-box" role="search">
+                <input type="text" placeholder="Search" aria-label="Search">
+                <span>🔍</span>
+            </form>
+            <section class="user-actions" aria-label="Profil Pengguna">
+                <span class="bell-icon">🔔</span>
+                <figure class="profile">
+                    <span class="avatar">👨🏽</span>
+                    <figcaption>Rusdi Ironi</figcaption>
+                </figure>
+            </section>
+        </header>
 
-        <section id="tentang-kami">
-            <h2>Tentang Kami</h2>
-            <p>Kami adalah tim yang berdedikasi untuk menyediakan layanan top-up terbaik bagi para gamer dan pengguna layanan digital. Dengan pengalaman bertahun-tahun, kami berkomitmen untuk memberikan pengalaman terbaik bagi pelanggan kami.</p>
+        <section class="content-area">
+            <section class="dashboard-grid">
+                <section class="flowchart-section">
+                    <h2 class="section-title">Task Flowchart</h2>
+                    <section class="kanban-board">
+
+                        <section class="kanban-col">
+                            <h3 class="col-header">To Do</h3>
+                            <article class="task-card">
+                                <h4 class="task-card-title">PKN</h4>
+                                <time class="task-card-due">Due 1/8</time>
+                                <span class="progress-bar">
+                                    <span class="progress-fill" style="width: 10%;"></span>
+                                </span>
+                            </article>
+                            <article class="task-card">
+                                <h4 class="task-card-title">Wawasan Pendidikan</h4>
+                                <time class="task-card-due">Due 15/7</time>
+                                <span class="progress-bar">
+                                    <span class="progress-fill" style="width: 10%;"></span>
+                                </span>
+                            </article>
+                        </section>
+
+                        <section class="kanban-col">
+                            <h3 class="col-header">Done (Submitted)</h3>
+                            <article class="task-card">
+                                <h4 class="task-card-title">Bahasa Indonesia</h4>
+                                <time class="task-card-due">Due 19/7</time>
+                                <span class="progress-bar">
+                                    <span class="progress-fill" style="width: 100%;"></span>
+                                </span>
+                            </article>
+                        </section>
+
+                <aside class="mini-calendar-card" aria-label="Kalender Mini">
+                    <h3 class="mini-cal-header">July</h3>
+                    <ol class="mini-cal-grid">
+                        <li class="mini-cal-day">1</li><li class="mini-cal-day">2</li><li class="mini-cal-day">3</li><li class="mini-cal-day">4</li><li class="mini-cal-day">5</li><li class="mini-cal-day">6</li><li class="mini-cal-day">7</li>
+                        <li class="mini-cal-day">8</li><li class="mini-cal-day">9</li><li class="mini-cal-day">10</li><li class="mini-cal-day pink">11</li><li class="mini-cal-day">12</li><li class="mini-cal-day">13</li><li class="mini-cal-day">14</li>
+                        <li class="mini-cal-day orange">15</li><li class="mini-cal-day">16</li><li class="mini-cal-day green">17</li><li class="mini-cal-day">18</li><li class="mini-cal-day orange">19</li><li class="mini-cal-day">20</li><li class="mini-cal-day">21</li>
+                        <li class="mini-cal-day">22</li><li class="mini-cal-day green">23</li><li class="mini-cal-day">24</li><li class="mini-cal-day">25</li><li class="mini-cal-day">26</li><li class="mini-cal-day">27</li><li class="mini-cal-day">28</li>
+                        <li class="mini-cal-day pink">29</li><li class="mini-cal-day">30</li><li class="mini-cal-day">31</li><li class="mini-cal-day muted">1</li><li class="mini-cal-day muted">2</li><li class="mini-cal-day muted">3</li><li class="mini-cal-day muted">4</li>
+                    </ol>
+                </aside>
+            </section>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2024 Website Top-up. All rights reserved.</p>
-    </footer>
+    <dialog class="modal-overlay" id="modal-add-task">
+        <a href="#" class="modal-backdrop-close" aria-label="Tutup"></a>
+        <article class="modal-box">
+            <header class="modal-header">
+                <h2>Add New Task</h2>
+                <a href="#" class="close-btn" aria-label="Tutup">✕</a>
+            </header>
+            <form action="#">
+                <fieldset class="form-group">
+                    <label for="task-title">Task Title</label>
+                    <input type="text" id="task-title" placeholder="Enter Task Title" required>
+                </fieldset>
+                <fieldset class="form-group">
+                    <label for="due-date">Due Date</label>
+                    <input type="date" id="due-date" required>
+                </fieldset>
+                <fieldset class="form-group">
+                    <label for="task-desc">Task Description</label>
+                    <textarea id="task-desc" placeholder="Description"></textarea>
+                </fieldset>
+                
+                <footer class="modal-footer">
+                    <a href="#" class="btn-submit">Add Task</a>
+                    <a href="#" class="btn-cancel">Cancel</a>
+                </footer>
+            </form>
+        </article>
+    </dialog>
 </body>
 </html>
